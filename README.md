@@ -1,5 +1,7 @@
 # Kenji e Duda: Plataforma Digital de Casamento
 
+![Tela inicial do site do casamento de Kenji e Duda](https://s0.wp.com/mshots/v1/https%3A%2F%2Fkenjieduda.com.br%2F?w=1200)
+
 Site de casamento desenvolvido com HTML, CSS e JavaScript puro.
 
 **Site ao vivo:** https://kenjieduda.com.br
