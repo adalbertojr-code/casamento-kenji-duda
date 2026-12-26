@@ -1,10 +1,8 @@
-# Kenji & Duda — Plataforma Digital de Casamento
+# Kenji e Duda: Plataforma Digital de Casamento
 
 Site de casamento desenvolvido com HTML, CSS e JavaScript puro.
 
-## Demo
-
-Acesse a versão publicada: [https://kenjieduda.com.br](https://kenjieduda.com.br)
+**Site ao vivo:** https://kenjieduda.com.br
 
 ## Funcionalidades
 
@@ -12,6 +10,7 @@ Acesse a versão publicada: [https://kenjieduda.com.br](https://kenjieduda.com.b
 - Programação do evento e informações dos locais, com mapa
 - Confirmação de presença (RSVP) com Firebase Auth e Realtime Database
 - Lista de presentes com reserva e pagamento via Pix, com Firebase Auth e Realtime Database
+- Painel dos noivos para acompanhar confirmações e presentes
 - Galeria de fotos
 - Perguntas frequentes
 
@@ -22,6 +21,7 @@ Acesse a versão publicada: [https://kenjieduda.com.br](https://kenjieduda.com.b
 - JavaScript
 - Firebase Auth
 - Firebase Realtime Database, usado no RSVP e na lista de presentes
+- GitHub Pages com domínio próprio
 
 ## Como rodar
 
@@ -29,22 +29,21 @@ Este é um projeto estático, sem etapa de build.
 
 1. Clone o repositório e entre na pasta do projeto:
 
-   ```bash
-   git clone https://github.com/adalbertojr-code/casamento-kenji-duda.git
-   cd casamento-kenji-duda
-   ```
+```bash
+git clone https://github.com/adalbertojr-code/casamento-kenji-duda.git
+cd casamento-kenji-duda
+```
 
 2. Sirva a pasta com um servidor local. Por exemplo, com Python:
 
-   ```bash
-   python3 -m http.server 8000
-   ```
+```bash
+python3 -m http.server 8000
+```
 
-3. Abra [http://localhost:8000](http://localhost:8000) no navegador.
+3. Abra http://localhost:8000 no navegador.
 
-Também é possível abrir o arquivo `index.html` diretamente no navegador, mas servir a pasta localmente é o recomendado para testar todos os recursos. Os recursos de RSVP e lista de presentes dependem da configuração do Firebase associada ao site.
+Também é possível abrir o arquivo `index.html` diretamente no navegador, mas servir a pasta localmente reproduz melhor o ambiente publicado.
 
----
+## Autor
 
-Projeto desenvolvido por Adalberto Júnior.
-GitHub: https://github.com/adalbertojr-code
+Desenvolvido por [Adalberto Júnior](https://github.com/adalbertojr-code).
